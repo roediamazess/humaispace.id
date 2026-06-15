@@ -1,0 +1,36 @@
+# Node / Frontend
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.vscode/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local database / temp
+git-temp/
+*.log
+.DS_Store
+Thumbs.db
+
+# Exclude databases and design files
+*.GDB
+*.dbml
+*.sql
+*.zip
